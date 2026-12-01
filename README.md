@@ -1,5 +1,4 @@
-Optima Science - новый современный, удобный и красивый калькулятор.
-Создан 30 ноября 2026 года. 
-Нумерация версий - 26(год).12(месяц).0.1(версия)
+Optima Science calculator.
 
-by Optima Dev
+https://devv-optima.github.io/Optima-Science/
+
